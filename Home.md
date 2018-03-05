@@ -10,17 +10,14 @@ To run everything you can do the following.
 4. git clone https://github.com/verde-id/verde-rp-example
 5. Go to each directory and follow the setup instructions in each directory.
 6. Start 3 terminals or xterms.
-7. 1st terminal, run this command. 
+7. In 1st terminal, run this command. 
 
     cd verde-ethereum
     npm start
+    aaa
+    bbb
+    ccc
 
-8. 2nd terminal, run this command.
-
-    cd verde-idp-example
-    CONFIG_FILE=../verde-ethereum/verde-config.json SERVEPORT=8181 npm start
-
-You should see something like this
 
     src/greenBoxApi/busInterface.js -> build/greenBoxApi/busInterface.js
     src/greenBoxApi/index.js -> build/greenBoxApi/index.js
@@ -29,7 +26,20 @@ You should see something like this
     IDP Web Server is running. Listening to port 8181
     createUser 0x5b9a4c2e5130093c578532d82c23efc4e33de776
 
-9. 3rd terminal, run this command.
+
+8. In 2nd terminal, run this command.
+
+    cd verde-idp-example
+    CONFIG_FILE=../verde-ethereum/verde-config.json SERVEPORT=8181 npm start
+
+You should see something like this
+
+    IDP Web Server is running. Listening to port 8181
+    createUser 0x5b9a4c2e5130093c578532d82c23efc4e33de776
+
+
+
+9. In 3rd terminal, run this command.
 
     cd verde-rp-example
     CONFIG_FILE=../verde-ethereum/verde-config.json SERVERORT=8182 npm start
