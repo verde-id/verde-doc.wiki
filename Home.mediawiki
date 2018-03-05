@@ -14,18 +14,6 @@ To run everything you can do the following.
 
     cd verde-ethereum
     npm start
-    aaa
-    bbb
-    ccc
-
-
-    src/greenBoxApi/busInterface.js -> build/greenBoxApi/busInterface.js
-    src/greenBoxApi/index.js -> build/greenBoxApi/index.js
-    src/index.js -> build/index.js
-    src/web/server.js -> build/web/server.js
-    IDP Web Server is running. Listening to port 8181
-    createUser 0x5b9a4c2e5130093c578532d82c23efc4e33de776
-
 
 8. In 2nd terminal, run this command.
 
