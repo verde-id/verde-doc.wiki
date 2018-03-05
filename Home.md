@@ -12,12 +12,13 @@ To run everything you can do the following.
 6. Start 3 terminals or xterms.
 7. 1st terminal, run this command. 
 
-`cd verde-ethereum; npm start`
+    cd verde-ethereum
+    npm start
 
 8. 2nd terminal, run this command.
 
-`cd verde-idp-example` 
-`CONFIG_FILE=../verde-ethereum/verde-config.json SERVEPORT=8181 npm start`
+    cd verde-idp-example
+    CONFIG_FILE=../verde-ethereum/verde-config.json SERVEPORT=8181 npm start
 
 You should see something like this
 
@@ -30,8 +31,8 @@ You should see something like this
 
 9. 3rd terminal, run this command.
 
-`cd verde-rp-example`
-`CONFIG_FILE=../verde-ethereum/verde-config.json SERVERORT=8182 npm start`
+    cd verde-rp-example
+    CONFIG_FILE=../verde-ethereum/verde-config.json SERVERORT=8182 npm start
 
 10. Open one of your browser tab to connect to IDP http://localhost:8181
 
