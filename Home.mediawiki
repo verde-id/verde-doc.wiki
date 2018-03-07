@@ -4,13 +4,21 @@ It has been tested with OS X and Linux.
 
 To run everything you can do the following.
 
-1. mkdir verde
+1. Create a new directory for all projects
 
-2. git clone https://github.com/verde-id/verde-idp-example
+  mkdir verde
 
-3. git clone https://github.com/verde-id/verde-ethereum
+2. 
 
-4. git clone https://github.com/verde-id/verde-rp-example
+  git clone https://github.com/verde-id/verde-ethereum
+
+3. 
+
+  git clone https://github.com/verde-id/verde-idp-example
+
+4. 
+
+  git clone https://github.com/verde-id/verde-rp-example
 
 5. Go to each directory and follow the setup instructions in each directory.
 
@@ -18,23 +26,23 @@ To run everything you can do the following.
 
 7. In 1st terminal, run this command. 
 
-    cd verde-ethereum
-    npm start
+  cd verde-ethereum
+  npm start
 
 8. In 2nd terminal, run this command.
 
-    cd verde-idp-example
-    CONFIG_FILE=../verde-ethereum/verde-config.json SERVER_PORT=8181 npm start
+  cd verde-idp-example
+  CONFIG_FILE=../verde-ethereum/verde-config.json SERVER_PORT=8181 npm start
 
 You should see something like this
 
-    IDP Web Server is running. Listening to port 8181
-    createUser 0x5b9a4c2e5130093c578532d82c23efc4e33de776
+  IDP Web Server is running. Listening to port 8181
+  createUser 0x5b9a4c2e5130093c578532d82c23efc4e33de776
 
 9. In 3rd terminal, run this command.
 
-    cd verde-rp-example
-    CONFIG_FILE=../verde-ethereum/verde-config.json SERVER_PORT=8182 npm start
+  cd verde-rp-example
+  CONFIG_FILE=../verde-ethereum/verde-config.json SERVER_PORT=8182 npm start
 
 10. Open one of your browser tab to connect to IDP http://localhost:8181
 
